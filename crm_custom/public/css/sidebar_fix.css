@@ -1,0 +1,108 @@
+/* ── Dark blue sidebar (CRM pages par) ── */
+#crm-custom-sidebar {
+    position: fixed;
+    left: 0;
+    top: 50px;
+    width: 240px;
+    height: calc(100vh - 50px);
+    background: #1a1a2e;
+    border-right: none;
+    padding: 0;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    box-shadow: 2px 0 12px rgba(0,0,0,0.3);
+}
+
+#crm-custom-sidebar .sb-brand {
+    padding: 18px 16px 14px;
+    border-bottom: 0.5px solid rgba(255,255,255,0.08);
+}
+
+#crm-custom-sidebar .sb-brand-icon {
+    width: 28px; height: 28px;
+    background: #4f8ef7;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+#crm-custom-sidebar .sb-brand h4 {
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0 0 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+#crm-custom-sidebar .sb-brand span {
+    color: rgba(255,255,255,0.35);
+    font-size: 11px;
+}
+
+#crm-custom-sidebar .sb-section {
+    padding: 12px 8px 4px;
+}
+
+#crm-custom-sidebar .sb-section-label {
+    color: rgba(255,255,255,0.28);
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    padding: 0 8px;
+    margin-bottom: 4px;
+}
+
+#crm-custom-sidebar a {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 8px 10px;
+    border-radius: 6px;
+    color: rgba(255,255,255,0.6);
+    font-size: 13px;
+    text-decoration: none;
+    margin-bottom: 2px;
+    transition: background 0.15s, color 0.15s;
+}
+
+#crm-custom-sidebar a:hover {
+    background: rgba(79,142,247,0.18);
+    color: #a8caff;
+}
+
+#crm-custom-sidebar a.active {
+    background: rgba(79,142,247,0.22);
+    color: #a8caff;
+}
+
+/* CRM pages par content shift */
+body.crm-page .page-container,
+body.crm-page .layout-main {
+    margin-left: 240px !important;
+}
+
+body.crm-page .navbar {
+    left: 240px !important;
+    width: calc(100% - 240px) !important;
+}
+
+/* CRM pages par Frappe filter sidebar hide */
+body.crm-page .layout-side-section {
+    display: none !important;
+}
+
+/* White sidebar par sirf Lab CRM rakho */
+.sidebar-item-container[item-name]:not([item-name="Lab CRM"]):not([item-name="Home"]):not([item-name="CRM Leads"]):not([item-name="Lab Bookings"]):not([item-name="CRM Follow-ups"]):not([item-name="CRM Opportunities"]):not([item-name="CRM Sample Collection"]) {
+    display: none !important;
+}
+
+.standard-sidebar-section[data-title="Personal"] {
+    display: none !important;
+}

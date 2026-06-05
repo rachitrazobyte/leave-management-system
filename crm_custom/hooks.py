@@ -4,7 +4,13 @@ app_publisher = "Rachit"
 app_description = "CRM system for managing leads, opportunities, bookings, and home sample collection workflow inside ERPNext."
 app_email = "rachit.razobyte@gmail.com"
 app_license = "mit"
-
+app_include_js = ['/assets/crm_custom/js/sidebar_fix.js']
+app_include_css = ['/assets/crm_custom/css/sidebar_fix.css']
+fixtures = [
+    "Client Script",
+    "Workflow",
+    "Report"
+]
 # Apps
 # ------------------
 
@@ -245,5 +251,4 @@ app_license = "mit"
 # Translation
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
-# ignore_translatable_strings_from = []
-
+# ignore_translatable_strin
