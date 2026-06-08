@@ -9,7 +9,8 @@ app_include_css = ['/assets/crm_custom/css/sidebar_fix.css']
 fixtures = [
     "Client Script",
     "Workflow",
-    "Report"
+    "Report",
+    "DocType"
 ]
 # Apps
 # ------------------
