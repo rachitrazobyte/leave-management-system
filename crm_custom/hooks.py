@@ -10,7 +10,10 @@ fixtures = [
     "Client Script",
     "Workflow",
     "Report",
-    "DocType"
+    {
+        "dt": "DocType",
+        "filters": [["module", "in", ["Leave Management", "Lab CRM"]]]
+    }
 ]
 # Apps
 # ------------------
