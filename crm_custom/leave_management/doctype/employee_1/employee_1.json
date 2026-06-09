@@ -3,7 +3,6 @@
  "allow_rename": 1,
  "autoname": "EMP-.####",
  "creation": "2026-06-04 15:44:07.293074",
- "custom": 1,
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
@@ -51,8 +50,8 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-06-04 17:28:05.373614",
- "modified_by": "rachit.razobyte@gmail.com",
+ "modified": "2026-06-09 12:24:45.521526",
+ "modified_by": "Administrator",
  "module": "Leave Management",
  "name": "Employee 1",
  "naming_rule": "Autoincrement",
@@ -67,6 +66,7 @@
    "read": 1,
    "report": 1,
    "role": "System Manager",
+   "select": 1,
    "share": 1,
    "write": 1
   }

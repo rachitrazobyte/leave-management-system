@@ -2,7 +2,6 @@
  "actions": [],
  "allow_rename": 1,
  "creation": "2026-06-04 16:26:47.440830",
- "custom": 1,
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
@@ -81,7 +80,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-06-05 12:27:10.294082",
+ "modified": "2026-06-08 15:35:51.708215",
  "modified_by": "rachit.razobyte@gmail.com",
  "module": "Leave Management",
  "name": "Leave Application",
@@ -104,5 +103,6 @@
  "rows_threshold_for_grid_search": 20,
  "sort_field": "modified",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "track_changes": 1
 }
